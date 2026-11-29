@@ -7,6 +7,7 @@ const ALLOWED_FRAME_ANCESTORS = "'self' http://localhost:5173 https://your-os-sh
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
+  base: 'icp_testing',
   server:{
     port: 5174,
     headers:{
